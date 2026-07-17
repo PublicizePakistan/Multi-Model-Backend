@@ -1,0 +1,20 @@
+{
+  "email": "test@example.com",
+  "password": "Test1234!"
+}
+
+
+
+
+
+OPENROUTER_API_KEY=your-key-here
+
+
+
+{
+  "content": "What is artificial intelligence?",
+  "model_slug": "openai/gpt-4o-mini",
+  "web_search": false
+}
+
+phase 5 have this api 
